@@ -36,3 +36,6 @@ temp/
 # Uploaded files
 uploads/*
 !uploads/.gitkeep
+
+# Local Codex metadata
+.codex
